@@ -10,14 +10,14 @@ preenche, para cada campo, seus dados
 o sistema cadastra o usuário para que ele possa efetuar o login no site.
 ***
 ## 2ª história: 
-Eu, enquanto jogador(a), quero encontrar uma equipe para conseguir ganhar partidas;
+Eu, enquanto jogador(a), quero encontrar uma equipe para conseguir disputar partidas;
 ## Critérios de aceitação
 ### dado: 
 que o usuário, enquanto logado no sistema, esteja sem equipe
 ### quando: 
 recebe um link com convite para entrar em uma equipe
 ### então: 
-o sistema cadastra o usuário em uma equipe.
+o sistema cadastra o usuário em uma equipe, tornando-o capaz de disputar partidas com sua nova equipe.
 ***
 ## 3ª história: Eu, enquanto jogador(a), quero montar uma equipe com meus amigos jogadores para disputar partidas e ter acesso às funcionalidades de um jogador líder;
 
@@ -35,7 +35,7 @@ que o jogador não está em nenhuma equipe
 ### quando: 
 preencher nome e sigla da nova equipe
 ### então: 
-poderá jogar fazendo parte da equipe criada
+poderá disputar partidas fazendo parte da equipe criada
 ***
 ## 4ª história: 
 Eu como jogador(a) gostaria de poder ver os títulos que eu já conquistei em competições passadas;
