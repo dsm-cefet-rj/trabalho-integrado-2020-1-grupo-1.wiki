@@ -124,82 +124,118 @@ o sistema apresentará as competições que a equipe está inscrita
 Eu, enquanto jogador(a) líder do time, quero poder convidar jogadores para o time;
 ## Critérios de aceitação 1/2
 ### dado: 
-Um jogador previamente cadastrado e com o perfil de Líder de um time
+um jogador previamente cadastrado e com o perfil de Líder de um time
 ### quando: 
-Convidar um jogador para a equipe
+convidar um jogador para a equipe
 ### então: 
-O líder recebe a notificação de que o jogador recebeu o convite
-Critérios de aceitação 2/2
-Dado: Um jogador previamente cadastrado cujo perfil tenha recebido o convite para fazer parte de um time
-Quando: Aceitar o convite
-Então: O jogador convidado passa a fazer parte do time do líder que o convidou
-    
-2ª história: Eu, enquanto jogador(a) líder do time, quero poder remover jogadores do time;
+o líder recebe a notificação de que o jogador recebeu o convite
+## Critérios de aceitação 2/2
+### dado: 
+um jogador previamente cadastrado cujo perfil tenha recebido o convite para fazer parte de um time
+### quando: 
+aceitar o convite
+### então: 
+o jogador convidado passa a fazer parte do time do líder que o convidou
+***
+## 2ª história: 
+Eu, enquanto jogador(a) líder do time, quero poder remover jogadores do time;
+## Critérios de aceitação
+### dado: 
+um jogador previamente cadastrado e com o perfil de Líder, com 1 ou mais jogadores em seu time
+### quando: 
+selecionar um jogador para remover de seu time
+### então: 
+o jogador selecionado é removido do seu time
+***
+## 3ª história: 
+Eu, enquanto jogador(a) líder do time, quero poder aceitar ou rejeitar solicitações de jogadores que queiram entrar na equipe sem o convite;
+## Critérios de aceitação 1/2
+### dado: 
+um jogador previamente cadastrado e com o perfil de Líder de equipe e com solicitações pendentes de outros jogadores para fazerem parte da equipe
+### quando: 
+Aceitar uma solicitação
+### então: 
+o jogador solicitante passa a compor a equipe 
+## Critérios de aceitação 2/2
+### dado: 
+um jogador previamente cadastrado e com o perfil de Líder de equipe e com solicitações pendentes de outros jogadores para fazerem parte da equipe
+### quando: 
+rejeitar uma solicitação
+### então: 
+a solicitação do jogador é removida da lista de solicitações pendentes 
+***
+## 4ª história: 
+Eu, enquanto jogador(a) líder do time, quero poder enviar para o administrador do campeonato um print do placar da partida jogada pelo meu time para que o mesmo possa validar se minha equipe obteve ou não a vitória;
+## Critérios de aceitação 
+### dado: 
+um jogador previamente cadastrado e com o perfil de Líder de equipe
+### quando: 
+submeter um print do placar
+### então: 
+recebe a notificação de que o print foi submetido com sucesso
+***
+## 5ª história: 
+Eu, como jogador líder, quero poder colocar meu time no campeonato desejado;
+## Critérios de aceitação 
+### dado: 
+um jogador previamente cadastrado e com o perfil de Líder de equipe, com um campeonato aberto em fase de inscrições de equipes
+## quando: 
+inscrever a equipe no campeonato
+### então: 
+a equipe terá sua inscrição submetida
+***
+## 6ª história: 
+Eu, como jogador principal, gostaria de poder filtrar os campeonatos com as especificações que eu quero;
+### dado: 
+um jogador previamente cadastrado e com o perfil de Líder de equipe, com um ou mais campeonatos previamente cadastrados
+### quando: 
+selecionar os filtros desejados
+### então: 
+visualiza a listagem com os campeonatos filtrados
+***
 
-Critérios de aceitação
-Dado: Um jogador previamente cadastrado e com o perfil de Líder, com 1 ou mais jogadores em seu time
-Quando: Selecionar um jogador para remover de seu time
-Então: O jogador selecionado é removido do seu time
+# Usuário: Administrador
 
-3ª história: Eu, enquanto jogador(a) líder do time, quero poder aceitar ou rejeitar solicitações de jogadores que queiram entrar na equipe sem o convite;
-    Critérios de aceitação 1/2
-Dado: Um jogador previamente cadastrado e com o perfil de Líder de equipe e com solicitações pendentes de outros jogadores para fazerem parte da equipe
-Quando: Aceitar uma solicitação
-Então: O jogador solicitante passa a compor a equipe 
-    Critérios de aceitação 2/2
-Dado: Um jogador previamente cadastrado e com o perfil de Líder de equipe e com solicitações pendentes de outros jogadores para fazerem parte da equipe
-Quando: Rejeitar uma solicitação
-Então: A solicitação do jogador é removida da lista de solicitações pendentes 
+## 1ª história: 
+Eu, enquanto administrador, quero poder criar um campeonato, para que as equipes possam competir;
 
-4ª história: Eu, enquanto jogador(a) líder do time, quero poder enviar para o administrador do campeonato um print do placar da partida jogada pelo meu time para que o mesmo possa validar se minha equipe obteve ou não a vitória;
-    Critérios de aceitação 
-Dado: Um jogador previamente cadastrado e com o perfil de Líder de equipe
-Quando: Submeter um print do placar
-Então: Recebe a notificação de que o print foi submetido com sucesso
-
-5ª história: Eu, como jogador líder quero poder colocar meu time no campeonato desejado;
-    Critérios de aceitação 
-Dado: Um jogador previamente cadastrado e com o perfil de Líder de equipe, com um campeonato aberto em fase de inscrições de equipes
-Quando: Inscrever a equipe no campeonato
-Então: A equipe terá sua inscrição submetida
-
-6ª história: Eu,como jogador principal gostaria de poder filtrar os campeonatos com as especificações que eu quero;
-Dado: Um jogador previamente cadastrado e com o perfil de Líder de equipe, com um ou mais campeonatos previamente cadastrados
-Quando: Selecionar os filtros desejados
-Então: Visualiza a listagem com os campeonatos filtrados
-
-Usuário: Administrador
-
-1ª história: Eu, enquanto administrador, quero poder criar um campeonato, para que as equipes possam competir;
-
-Critérios de aceitação:
-dado: que o login foi feito por uma conta cadastrada como administrador
-quando: for clicado no botão de “Nova Competição”
-então: deve ser encaminhado para uma página de criação de nova competição.
-
-
-2ª história: Eu, enquanto administrador, devo poder decidir qual das equipes saiu vencedora da partida;
-
-Critérios de aceitação;
-dado: que o login foi feito por uma conta cadastrada como administrador
-quando: uma partida for finalizada
-então: deve ser possível cadastrar o vencedor.
-
-
-3ª história: Eu, enquanto administrador, devo receber denúncias de hackers no jogo e poder pausar a competição para averiguar;
-
-Critérios de aceitação;
-dado: que o login foi feito por uma conta cadastrada como administrador
-quando: receber denúncias de hackers na partida
-então: permitir que seja pausada para averiguação.
-
-
-4ª história:Eu,como administrador, devo poder mandar mensagens para os integrantes das equipes;
-
-Critérios de aceitação;
-dado: que o login foi feito por uma conta cadastrada como administrador
-quando: selecionar uma partida e clicar no botão de “Enviar Mensagem”
-então: permitir enviar mensagens que podem ser lidas por todos os integrantes das equipes.
+## Critérios de aceitação:
+### dado: 
+que o login foi feito por uma conta cadastrada como administrador
+### quando: 
+for clicado no botão de “Nova Competição”
+### então: 
+deve ser encaminhado para uma página de criação de nova competição.
+***
+## 2ª história: 
+Eu, enquanto administrador, devo poder decidir qual das equipes saiu vencedora da partida;
+## Critérios de aceitação:
+### dado: 
+que o login foi feito por uma conta cadastrada como administrador
+### quando: 
+uma partida for finalizada
+### então: 
+deve ser possível cadastrar o vencedor.
+***
+## 3ª história: 
+Eu, enquanto administrador, devo receber denúncias de hackers no jogo e poder pausar a competição para averiguar;
+## Critérios de aceitação:
+### dado: 
+que o login foi feito por uma conta cadastrada como administrador
+### quando: 
+receber denúncias de hackers na partida
+### então: 
+permitir que seja pausada para averiguação.
+***
+## 4ª história: 
+Eu,como administrador, devo poder mandar mensagens para os integrantes das equipes;
+## Critérios de aceitação:
+### dado: 
+que o login foi feito por uma conta cadastrada como administrador
+### quando: 
+selecionar uma partida e clicar no botão de “Enviar Mensagem”
+### então: 
+permitir enviar mensagens que podem ser lidas por todos os integrantes das equipes.
 
 
 
