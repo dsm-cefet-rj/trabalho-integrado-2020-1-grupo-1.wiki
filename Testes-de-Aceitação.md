@@ -19,7 +19,8 @@ recebe um link com convite para entrar em uma equipe
 ### então: 
 o sistema cadastra o usuário em uma equipe, tornando-o capaz de disputar partidas com sua nova equipe.
 ***
-## 3ª história: Eu, enquanto jogador(a), quero montar uma equipe com meus amigos jogadores para disputar partidas e ter acesso às funcionalidades de um jogador líder;
+## 3ª história: 
+Eu, enquanto jogador(a), quero montar uma equipe com meus amigos jogadores para disputar partidas e ter acesso às funcionalidades de um jogador líder;
 
 ## Critérios de aceitação 1/2
 ### dado: 
