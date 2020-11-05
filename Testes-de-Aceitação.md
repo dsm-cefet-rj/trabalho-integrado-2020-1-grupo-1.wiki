@@ -19,15 +19,23 @@ recebe um link com convite para entrar em uma equipe
 ### então: 
 o sistema cadastra o usuário em uma equipe.
 ***
-## 3ª história: 
-Eu, enquanto jogador(a), quero montar uma equipe com meus amigos jogadores para conseguir ganhar RPs e ganhar partidas e ter acesso às funcionalidades de um jogador líder;
-## Critérios de aceitação
+## 3ª história: Eu, enquanto jogador(a), quero montar uma equipe com meus amigos jogadores para disputar partidas e ter acesso às funcionalidades de um jogador líder;
+
+## Critérios de aceitação 1/2
 ### dado: 
 que o jogador não está em nenhuma equipe
 ### quando: 
 preencher nome e sigla da nova equipe
 ### então: 
 o criador da equipe terá acesso às funcionalidades de administrador da equipe e a equipe estará criada.
+
+## Critérios de aceitação 2/2
+### dado: 
+que o jogador não está em nenhuma equipe
+### quando: 
+preencher nome e sigla da nova equipe
+### então: 
+poderá jogar fazendo parte da equipe criada
 ***
 ## 4ª história: 
 Eu como jogador(a) gostaria de poder ver os títulos que eu já conquistei em competições passadas;
