@@ -5,9 +5,9 @@ Eu, enquanto jogador(a), quero criar uma conta no site, para conseguir fazer log
 ### dado: 
 um usuário não cadastrado no sistema
 ### quando: 
-preenche, para cada campo, seus dados
+preenche login e senha
 ### então: 
-o sistema cadastra o usuário para que ele possa efetuar o login no site.
+o sistema cadastra o usuário e redireciona ele para a tela de login.
 ***
 ## 2ª história: 
 Eu, enquanto jogador(a), quero encontrar uma equipe para conseguir disputar partidas;
@@ -17,7 +17,7 @@ que o usuário, enquanto logado no sistema, esteja sem equipe
 ### quando: 
 recebe um link com convite para entrar em uma equipe
 ### então: 
-o sistema cadastra o usuário em uma equipe, tornando-o capaz de disputar partidas com sua nova equipe.
+ao clicar no link, o sistema cadastra o usuário em equipe e adiciona os dados de equipe e data de entrada na equipe na tela principal do usuário.
 ***
 ## 3ª história: 
 Eu, enquanto jogador(a), quero montar uma equipe com meus amigos jogadores para disputar partidas e ter acesso às funcionalidades de um jogador líder;
@@ -26,17 +26,17 @@ Eu, enquanto jogador(a), quero montar uma equipe com meus amigos jogadores para 
 ### dado: 
 que o jogador não está em nenhuma equipe
 ### quando: 
-preencher nome e sigla da nova equipe
+submeter ao sistema os seguintes dados: nome da equipe e sigla e clicar no botão "Criar"
 ### então: 
-o criador da equipe terá acesso às funcionalidades de administrador da equipe e a equipe estará criada.
+o sistema irá registrar a equipe, dando ao usuário criador da equipe acesso às funcionalidades de administrador da equipe e adicionará nome e sigla da equipe na tela principal do usuário.
 
 ## Critérios de aceitação 2/2
 ### dado: 
 que o jogador não está em nenhuma equipe
 ### quando: 
-preencher nome e sigla da nova equipe
+submeter ao sistema os seguintes dados: nome da equipe e sigla
 ### então: 
-poderá disputar partidas fazendo parte da equipe criada
+o usuário terá cadastrado a equipe no sistema e em sua conta, mostrando os dados da equipe (nome e sigla) em suas partidas.
 ***
 ## 4ª história: 
 Eu como jogador(a) gostaria de poder ver os títulos que eu já conquistei em competições passadas;
@@ -44,9 +44,9 @@ Eu como jogador(a) gostaria de poder ver os títulos que eu já conquistei em co
 ### dado: 
 que o usuário venceu competições
 ### quando: 
-estiver na tela pós login(Index)
+estiver na tela pós login(Index) e clicar na aba de "titulos"
 ### então: 
-o sistema mostra os títulos que o jogador já conquistou
+o sistema recupera nome do torneio e data dos títulos obtidos, deixando-os a amostra para o usuário ver.
 ***
 ## 5ª história: 
 Como jogador(a), eu gostaria de denunciar um hacker na minha competição;
@@ -64,7 +64,7 @@ Como um jogador(a), eu gostaria de ver com quais times a minha equipe irá duela
 ### dado: 
 que o jogador está em uma competição ativa
 ### quando: 
-estiver na tela de chaveamento
+estiver na tela principal da competição
 ### então: 
 o sistema mostrará as equipes que venceram e avançaram em suas chaves
 ***
@@ -76,7 +76,7 @@ o usuário está cadastrado no sistema e deseja alterar suas informações
 ### quando: 
 o usuário entra na tela de editar perfil, acessada através do menu principal
 ### então:
-o usuário fará alteração em seus dados
+o usuário fará alteração em todos os dados desejados e para submeter a retificação ao sistema, o usuário deve clicar em "salvar" e as informações novas substituirão as antigas.
 ***
 ## 8ª história: 
 Eu, como jogador gostaria de poder ver o histórico das competições que eu já joguei;
@@ -84,9 +84,9 @@ Eu, como jogador gostaria de poder ver o histórico das competições que eu já
 ### dado:
 o usuário estando em uma das equipes e tendo já disputado alguma competição
 ### quando: 
-o usuário acessa a tela da sua equipe
+o usuário clica em "visualizar", na tela de equipe 
 ### então: 
-ele terá o histórico de competições da equipe.
+O sistema irá buscar nome e data das últimas três competições que a equipe do usuário tenha participado.
 ***
 ## 9ª história: 
 Eu, como jogador gostaria de poder fazer login para conseguir criar ou entrar em uma equipe, bem como visualizar o perfil de outros jogadores;
@@ -94,9 +94,9 @@ Eu, como jogador gostaria de poder fazer login para conseguir criar ou entrar em
 ### dado: 
 que o jogador está cadastrado no sistema
 ### quando: 
-digitar as informações necessárias para o login
+digitar nome de usuario e senha
 ### então: 
-o usuário estará logado, tornando-o apto para usufruir das funcionalidades do sistema
+o usuário será redirecionado para o Index
 ***
 ## 10ª história: 
 Eu, como jogador quero ter a opção de recuperar minha senha caso eu esqueça dela;
@@ -114,7 +114,7 @@ Eu,como jogador gostaria de ver o campeonato em que meu time está inscrito
 ### dado: 
 que o usuário e sua equipe estão inscritos em uma competição
 ### quando: 
-acessarem a tela de competições, através do menu
+acessarem a tela de competições, através do menu 
 ### então: 
 o sistema apresentará as competições que a equipe está inscrita
 ***
