@@ -5,7 +5,14 @@ Eu, enquanto jogador(a), quero criar uma conta no site, para conseguir fazer log
 ### dado: 
 um usuário não cadastrado no sistema
 ### quando: 
-preenche login e senha
+preenche os seguintes campos obrigatórios de cadastro com dados válidos:
+1. Nome
+2. Nome de Usuário do League of Legends
+3. E-mail
+4. Senha
+5. Confirmação da senha (valor igual ao campo Senha)
+6. Check de declaração de aceite dos termos de uso
+e clica em Cadastrar 
 ### então: 
 o sistema cadastra o usuário e redireciona ele para a tela de login.
 ***
