@@ -5,15 +5,16 @@ Eu, enquanto jogador(a), quero criar uma conta no site, para conseguir fazer log
 ### dado: 
 um usuário não cadastrado no sistema
 ### quando: 
-preencher os seguintes campos obrigatórios de cadastro com dados válidos:
-1. Nome
-2. Nome de Usuário do League of Legends
-3. E-mail
-4. Senha
-5. Confirmação da senha (valor igual ao campo Senha)
-6. Check de declaração de aceite dos termos de uso e clicar em Cadastrar 
+enquanto estiver na tela de cadastro(signup),preencher os seguintes campos obrigatórios de cadastro com dados válidos:
+1. Nome(signup_name)
+2. Nome de Usuário do League of Legends(signup_username)
+3. E-mail(signup_email)
+4. Senha(signup_password)
+5. Confirmação da senha (valor igual ao campo Senha)(signup_confirm_password)
+6. Check de declaração de aceite dos termos de uso e clicar em Cadastrar(cb_policies)
+7. Clicar na confirmação de cadastro(btn_signup)
 ### então: 
-o sistema cadastra o usuário e redireciona ele para a tela de login.
+o sistema cadastra o usuário e redireciona ele para a tela de login(signin).
 ***
 ## 2ª história: 
 Eu, enquanto jogador(a), quero encontrar uma equipe para conseguir disputar partidas;
@@ -32,7 +33,7 @@ Eu, enquanto jogador(a), quero montar uma equipe com meus amigos jogadores para 
 ### dado: 
 que o jogador não está em nenhuma equipe
 ### quando: 
-submeter ao sistema os seguintes dados: nome da equipe e sigla e clicar no botão "Criar"
+estiver na página "Criar Equipe"(newTeam) e submeter ao sistema os seguintes dados: nome da equipe(team_name) e sigla(team_initials) e clicar no botão "Criar"(btn_create_team).
 ### então: 
 o sistema irá registrar a equipe, dando ao usuário criador da equipe acesso às funcionalidades de administrador da equipe e adicionará nome e sigla da equipe na tela principal do usuário.
 
@@ -40,7 +41,7 @@ o sistema irá registrar a equipe, dando ao usuário criador da equipe acesso à
 ### dado: 
 que o jogador não está em nenhuma equipe
 ### quando: 
-submeter ao sistema os seguintes dados: nome da equipe e sigla
+estiver na página "Criar Equipe"(newTeam) e submeter ao sistema os seguintes dados: nome da equipe(team_name) e sigla(team_initials) e clicar no botão "Criar"(btn_create_team).
 ### então: 
 o usuário terá cadastrado a equipe no sistema e em sua conta, mostrando os dados da equipe (nome e sigla) em suas partidas.
 ***
@@ -80,9 +81,9 @@ Eu, como usuário gostaria de poder editar minhas informações (menos o email q
 ### dado: 
 o usuário está cadastrado no sistema e deseja alterar suas informações
 ### quando: 
-o usuário entra na tela de editar perfil, acessada através do menu principal
+o usuário entra na tela de editar perfil(editProfile), acessada através do menu principal
 ### então:
-o usuário fará alteração em todos os dados desejados e para submeter a retificação ao sistema, o usuário deve clicar em "salvar" e as informações novas substituirão as antigas.
+o usuário fará alteração em todos os dados desejados e para submeter a retificação ao sistema, o usuário deve clicar em "salvar"(btn_save) e as informações novas substituirão as antigas.
 ***
 ## 8ª história: 
 Eu, como jogador gostaria de poder ver o histórico das competições que eu já joguei;
@@ -90,9 +91,9 @@ Eu, como jogador gostaria de poder ver o histórico das competições que eu já
 ### dado:
 o usuário estando em uma das equipes e tendo já disputado alguma competição
 ### quando: 
-o usuário clica em "visualizar", na tela de equipe 
+o usuário clica em "visualizar"(btn_viewTeam), na tela de equipe 
 ### então: 
-O sistema irá buscar nome e data das últimas três competições que a equipe do usuário tenha participado.
+O sistema irá buscar nome e data das últimas três competições que a equipe do usuário tenha participado, deixando os dados expostos na aba "Histórico de Competições".
 ***
 ## 9ª história: 
 Eu, como jogador gostaria de poder fazer login para conseguir criar ou entrar em uma equipe, bem como visualizar o perfil de outros jogadores;
@@ -100,27 +101,35 @@ Eu, como jogador gostaria de poder fazer login para conseguir criar ou entrar em
 ### dado: 
 que o jogador está cadastrado no sistema
 ### quando: 
-digitar nome de usuario e senha
+estiver na tela de login(signin), digitar email(lgn_email) e senha(lgn_password) e clicar em "Entrar"(btn_login)
 ### então: 
 o usuário será redirecionado para o Index
 ***
 ## 10ª história: 
 Eu, como jogador quero ter a opção de recuperar minha senha caso eu esqueça dela;
-## Critérios de aceitação
+## Critérios de aceitação 1/2
 ### dado: 
 que o usuário está cadastrado no sistema
 ### quando: 
-informa seu email para retificação de senha
+ao confirmar a mudança, informa seu email(lgn_email) para retificação de senha
 ### então: 
 será encaminhado um link para alteração
+
+## Critérios de aceitação 2/2
+### dado: 
+que o usuário está cadastrado no sistema
+### quando: 
+ao cancelar a mudança
+### então: 
+será encaminhado de volta para a tela de login(signin)
 ***
 ## 11ª história: 
-Eu,como jogador gostaria de ver o campeonato em que meu time está inscrito
+Eu, como jogador gostaria de ver o campeonato em que meu time está inscrito
 ## Critérios de aceitação
 ### dado: 
 que o usuário e sua equipe estão inscritos em uma competição
 ### quando: 
-acessarem a tela de competições, através do menu 
+acessarem a tela de competições(competition), através do menu(btn_menu) 
 ### então: 
 o sistema apresentará as competições que a equipe está inscrita
 ***
