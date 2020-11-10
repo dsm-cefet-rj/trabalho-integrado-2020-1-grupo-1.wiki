@@ -2,16 +2,16 @@
 
 <div align="center">
 
-![Tela de login](https://uploaddeimagens.com.br/images/002/947/566/full/1_-_login.png?1604539738)
+![Tela de login](https://uploaddeimagens.com.br/images/002/954/227/full/login.png?1604972090)
 
 <br/>
 
-|Elemento|ID|
-|:------:|:-:|
-|Tela|signin|
-|Input email|lgn_email|
-|Input senha|lgn_password|
-|Botão entrar|btn_login|
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|signin||
+|Input username|lgn_username|String|
+|Input senha|lgn_password|String com tamanho mínimo de 8 caracteres|
+|Botão entrar|btn_login||
 
 </div>
 
@@ -24,17 +24,17 @@
 
 <br/>
 
-|Elemento|ID|
-|:------:|:-:|
-|Tela|signup|
-|Input nome|signup_name|
-|Input username|signup_username|
-|Botão upload|btn_select_image|
-|Input email|signup_email|
-|Input senha|signup_password|
-|Input confirmar senha|signup_confirm_password|
-|Checkbox políticas|cb_policies|
-|Botão cadastrar|btn_signup|
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|signup||
+|Input nome|signup_name||
+|Input username|signup_username|String contendo um valor ainda não presente em um registro na base de dados|
+|Botão upload|btn_select_image|Imagem com formato JPG ou PNG|
+|Input email|signup_email|String representando um endereço de email com formato e domínio válidos|
+|Input senha|signup_password|String com tamanho mínimo de 8 caracteres|
+|Input confirmar senha|signup_confirm_password|String com valor idêntico ao input anterior|
+|Checkbox políticas|cb_policies||
+|Botão cadastrar|btn_signup||
 
 </div>
 
@@ -77,25 +77,25 @@
 
 <div align="center">
 
-![Tela de editar perfil](https://uploaddeimagens.com.br/images/002/947/571/full/5_-_editar-perfil.png?1604539857)
+![Tela de editar perfil](https://uploaddeimagens.com.br/images/002/954/245/full/edut.png?1604972693)
 
 <br/>
 
-|Elemento|ID|
-|:------:|:-:|
-|Tela|editProfile|
-|Input nome|edit_name|
-|Input username|edit_username|
-|Botão upload|btn_select_image|
-|Input role|edit_role|
-|Input campeão 1|edit_champion_1|
-|Input campeão 2|edit_champion_2|
-|Input campeão 3|edit_champion_3|
-|Input facebook|edit_facebook|
-|Input instagram|edit_instagram|
-|Input twitter|edit_twitter|
-|Input outras|edit_others|
-|Botão salvar|btn_save|
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|editProfile||
+|Input nome|edit_name|String|
+|Input username|edit_username|String contendo um valor ainda não presente em um registro na base de dados ou o valor atual do registro|
+|Botão upload|btn_select_image|Imagem no formato JPG ou PNG|
+|Input role|edit_role|Um dentre os seguintes valores: Top, Jungler, Mid, Ad Carry, Support, Fill|
+|Input campeão 1|edit_champion_1|Um dentre os campeões do League of Legends recuperados da API da Riot|
+|Input campeão 2|edit_champion_2|Um dentre os campeões do League of Legends recuperados da API da Riot|
+|Input campeão 3|edit_champion_3|Um dentre os campeões do League of Legends recuperados da API da Riot|
+|Input facebook|edit_facebook|String|
+|Input instagram|edit_instagram|String|
+|Input twitter|edit_twitter|String|
+|Input outras|edit_others|String|
+|Botão salvar|btn_save||
 
 </div>
 
@@ -141,13 +141,13 @@
 
 <br/>
 
-|Elemento|ID|
-|:------:|:-:|
-|Tela|newTeam|
-|Input nome da equipe|team_name|
-|Input sigla|team_initials|
-|Botão upload|btn_select_image|
-|Botão criar|btn_create_team|
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|newTeam||
+|Input nome da equipe|team_name|String|
+|Input sigla|team_initials|String|
+|Botão upload|btn_select_image|Imagem de formato PNG|
+|Botão criar|btn_create_team||
 
 </div>
 
@@ -160,13 +160,13 @@
 
 <br/>
 
-|Elemento|ID|
-|:------:|:-:|
-|Tela|competition|
-|Botão nível|btn_filter_level|
-|Botão máximo de equipes|btn_filter_max_teams|
-|Botão premiação|btn_filter_awards|
-|Botão competição|btn_**id**_**competição**|
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|competition||
+|Botão nível|btn_filter_level|Um dentre os seguintes valores: Livre, Bronze, Prata, Ouro, Platina, Diamante, Mestre, Grão-Mestre, Desafiante|
+|Botão máximo de equipes|btn_filter_max_teams|Int|
+|Botão premiação|btn_filter_awards|String|
+|Botão competição|btn_**id**_**competição**||
 
 </div>
 
@@ -195,35 +195,57 @@
 
 <br/>
 
-|Elemento|ID|
-|:------:|:-:|
-|Tela|viewMatch|
-|Botão enviar print|btn_send_print|
-|Botão reportar|btn_report|
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|viewMatch||
+|Botão enviar print|btn_send_print|Imagem no formato PNG ou JPG|
+|Botão reportar|btn_report||
 
 </div>
 
 <br/>
-<h2 align="center">Tela de nova competição</h2>
+
+<h2 align="center">Tela de partida 2</h2>
 
 <div align="center">
 
-![Tela de nova competição](https://uploaddeimagens.com.br/images/002/947/579/full/12_-_nova-competicao.png?1604540029)
+![Tela de partida 2](https://uploaddeimagens.com.br/images/002/954/241/full/report.png?1604972432)
 
 <br/>
 
 |Elemento|ID|
 |:------:|:-:|
-|Tela|newCompetition|
-|Input nome da competição|competition_name|
-|Input sigla|competition_initials|
-|Botão de upload|competition_select_picture|
-|Input nivel|competition_level|
-|Input data início|competition_initial_date|
-|Input data fim|competition_final_date|
-|Input premiação|competition_awards|
-|Input regras|competition_rules|
-|Botão enviar|btn_create_competition|
+|Tela|viewMatch|
+|Input ocorrência|report_occurrence|
+|Botão upload print|btn_occurrence_print|
+|Botão enviar|btn_send_report|
+
+</div>
+
+<br/>
+
+<h2 align="center">Tela de nova competição</h2>
+
+<div align="center">
+
+![Tela de nova competição](https://uploaddeimagens.com.br/images/002/954/248/full/aaa.png?1604972960)
+
+<br/>
+
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|newCompetition||
+|Input nome da competição|competition_name|String|
+|Input sigla|competition_initials|String|
+|Botão de upload|competition_select_picture|Imagem no formato PNG ou JPG|
+|Input nivel|competition_level|Um dentre os seguintes valores: Livre, Bronze, Prata, Ouro, Platina, Diamante, Mestre, Grão-Mestre, Desafiante|
+|Input data início|competition_initial_date|Data no formato dd/mm/aaaa|
+|Input data fim|competition_final_date|Data no formato dd/mm/aaaa|
+|Input data início da inscrição|competition_initial_subscription_date|Data no formato dd/mm/aaaa|
+|Input data fim da inscrição|competition_final_subscription_date|Data no formato dd/mm/aaaa|
+|Input premiação|competition_awards|String|
+|Input regras|competition_rules|String|
+|Botão enviar|btn_create_competition||
 
 </div>
 
@@ -251,6 +273,25 @@
 
 <div align="center">
 
+![Tela de sua competição 2](https://uploaddeimagens.com.br/images/002/954/242/full/edit_date.png?1604972449)
+
+<br/>
+
+|Elemento|ID|
+|:------:|:-:|
+|Tela|myCompetition|
+|Input data|edit_date|
+|Input horário|edit_time|
+|Botão enviar|btn_save_edit|
+
+</div>
+
+<br/>
+
+<h2 align="center">Tela de sua competição 2</h2>
+
+<div align="center">
+
 ![Tela de sua competição 2](https://uploaddeimagens.com.br/images/002/947/580/full/13_-_sua-competicao-part2.png?1604540049)
 
 <br/>
@@ -266,3 +307,40 @@
 |Botão de editar data e horário|btn_edit_datehour|
 
 </div>
+
+<br/>
+
+<h2 align="center">Tela de recuperar senha</h2>
+
+<div align="center">
+
+![Tela de recuperar senha](https://uploaddeimagens.com.br/images/002/954/237/full/recoverpt1.png?1604972406)
+
+<br/>
+
+|Elemento|ID|
+|:------:|:-:|
+|Tela|recover1|
+|Input email|recover_email|
+
+</div>
+
+<br/>
+
+<h2 align="center">Tela de alterar senha</h2>
+
+<div align="center">
+
+![Tela de alterar senha](https://uploaddeimagens.com.br/images/002/954/239/full/recoverpt2.png?1604972420)
+
+<br/>
+
+|Elemento|ID|
+|:------:|:-:|
+|Tela|recover2|
+|Input senha|recover_password|
+|Input confirmar senha|recover_confirm_password|
+
+</div>
+
+<br/>
