@@ -117,6 +117,23 @@
 </div>
 
 <br/>
+<h2 align="center">Tela de menu da equipe 2</h2>
+
+<div align="center">
+
+![Tela de menu da equipe 2](https://uploaddeimagens.com.br/images/002/954/269/full/sair.png?1604975130)
+
+<br/>
+
+|Elemento|ID|
+|:------:|:-:|
+|Tela|team|
+|Botão sim|btn_confirm_leave|
+|Botão não|btn_cancel_leave|
+
+</div>
+
+<br/>
 <h2 align="center">Tela de visualizar equipe</h2>
 
 <div align="center">
@@ -167,6 +184,22 @@
 |Botão máximo de equipes|btn_filter_max_teams|Int|
 |Botão premiação|btn_filter_awards|String|
 |Botão competição|btn_**id**_**competição**||
+
+</div>
+
+<br/>
+<h2 align="center">Tela de inscrição na competição</h2>
+
+<div align="center">
+
+![Tela de inscrição na competição](https://uploaddeimagens.com.br/images/002/954/275/full/aaaaaa.png?1604975452)
+
+<br/>
+
+|Elemento|ID|
+|:------:|:-:|
+|Tela|competition|
+|Botão de inscrição|btn_subscription|
 
 </div>
 
