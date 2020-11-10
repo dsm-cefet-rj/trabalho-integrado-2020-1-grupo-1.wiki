@@ -43,7 +43,7 @@
 
 <div align="center">
 
-![Home](https://uploaddeimagens.com.br/images/002/947/568/full/3_-_index.png?1604539809)
+![Home](https://uploaddeimagens.com.br/images/002/954/266/full/index.png?1604974740)
 
 <br/>
 
