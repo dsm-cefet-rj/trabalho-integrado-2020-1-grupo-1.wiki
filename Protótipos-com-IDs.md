@@ -228,7 +228,7 @@
 
 <div align="center">
 
-![Tela de nova competição](https://uploaddeimagens.com.br/images/002/954/248/full/aaa.png?1604972960)
+![Tela de nova competição](https://uploaddeimagens.com.br/images/002/954/271/full/bbbb.png?1604975296)
 
 <br/>
 
