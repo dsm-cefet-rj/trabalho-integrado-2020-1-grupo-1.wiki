@@ -198,8 +198,25 @@
 
 |Elemento|ID|
 |:------:|:-:|
-|Tela|competition|
+|Tela|competitionDetails|
 |Botão de inscrição|btn_subscription|
+
+</div>
+
+<br/>
+<h2 align="center">Tela de inscrição na competição2</h2>
+
+<div align="center">
+
+![Tela de inscrição na competição2](https://uploaddeimagens.com.br/images/002/955/433/full/competitionDetails.png?1605034346)
+
+<br/>
+
+|Elemento|ID|
+|:------:|:-:|
+|Tela|competitionDetails|
+|Checkbox membro|cb_player_**username**|
+|Botão de inscrição|btn_finish|
 
 </div>
 
