@@ -372,6 +372,7 @@
 |:------:|:-:|
 |Tela|recover1|
 |Input email|recover_email|
+|Botão enviar|btn_recover_send|
 
 </div>
 
@@ -390,6 +391,7 @@
 |Tela|recover2|
 |Input senha|recover_password|
 |Input confirmar senha|recover_confirm_password|
+|Botão salvar|btn_recover_save|
 
 </div>
 
