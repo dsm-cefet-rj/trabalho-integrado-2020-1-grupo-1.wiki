@@ -237,9 +237,9 @@ a competição é criada e a tela é redirecionada para a tela da Sua Competiç�
 Eu, enquanto administrador, devo poder decidir qual das equipes saiu vencedora da partida;
 ## Critérios de aceitação:
 ### dado: 
-que o login foi feito por uma conta cadastrada como administrador e está na tela da Sua Competição(myCompetition)
+que o login foi feito por uma conta cadastrada como administrador, está na tela da Sua Competição(myCompetition) e o print do final da partida está disponível no Ver print(btn_see_print),
 ### quando: 
-uma partida for finalizada e o print for colocado no Ver print(btn_see_print), deve ser clicado no botão do time vencedor, Time 1(btn_winner_1) ou Time 2(btn_winner_2).
+clicado no botão do time vencedor, Time 1(btn_winner_1) ou Time 2(btn_winner_2).
 ### então: 
 o vencedor é cadastrado e avança de fase.
 ***
