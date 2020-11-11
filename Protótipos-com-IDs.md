@@ -263,12 +263,12 @@
 
 <br/>
 
-|Elemento|ID|
-|:------:|:-:|
-|Tela|viewMatch|
-|Input ocorrência|report_occurrence|
-|Botão upload print|btn_occurrence_print|
-|Botão enviar|btn_send_report|
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|viewMatch||
+|Input ocorrência|report_occurrence|String|
+|Botão upload print|btn_occurrence_print|Imagem no formato PNG ou JPG|
+|Botão enviar|btn_send_report||
 
 </div>
 
@@ -327,12 +327,12 @@
 
 <br/>
 
-|Elemento|ID|
-|:------:|:-:|
-|Tela|myCompetition|
-|Input data|edit_date|
-|Input horário|edit_time|
-|Botão enviar|btn_save_edit|
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|myCompetition||
+|Input data|edit_date|Data no formato dd/mm/aaaa|
+|Input horário|edit_time|Hora no fomato hh:mm:ss|
+|Botão enviar|btn_save_edit||
 
 </div>
 
@@ -368,11 +368,11 @@
 
 <br/>
 
-|Elemento|ID|
-|:------:|:-:|
-|Tela|recover1|
-|Input email|recover_email|
-|Botão enviar|btn_recover_send|
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|recover1||
+|Input email|recover_email|String representando um endereço de email com formato e domínio válidos|
+|Botão enviar|btn_recover_send||
 
 </div>
 
@@ -386,12 +386,12 @@
 
 <br/>
 
-|Elemento|ID|
-|:------:|:-:|
-|Tela|recover2|
-|Input senha|recover_password|
-|Input confirmar senha|recover_confirm_password|
-|Botão salvar|btn_recover_save|
+|Elemento|ID|Domínio|
+|:------:|:-:|:----:|
+|Tela|recover2||
+|Input senha|recover_password|String com tamanho mínimo de 8 caracteres|
+|Input confirmar senha|recover_confirm_password|String com valor idêntico ao campo anterior|
+|Botão salvar|btn_recover_save||
 
 </div>
 
