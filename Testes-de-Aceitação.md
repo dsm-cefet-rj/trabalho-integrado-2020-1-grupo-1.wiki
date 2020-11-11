@@ -218,39 +218,49 @@ Eu, enquanto administrador, quero poder criar um campeonato, para que as equipes
 ### dado: 
 que o login foi feito por uma conta cadastrada como administrador
 ### quando: 
-for clicado no botão de “Nova Competição”
+estiver na tela de Nova Competição(newCompetition), preencher os campos obrigatórios para cadastrar a nova competição:
+Nome da Competição(competition_name),
+Sigla(competition_initials),
+Nivel(competition_level),
+Data/Horário início(competition_initial_date),
+Data/Horário fim(competition_final_date),
+Data/Horário início da inscrição(competition_initial_subscription_date),
+Data/Horário fim da inscrição(competition_final_subscription_date),
+Premiação(competition_rewards),
+Regras(competition_rules)
+e clicar em Enviar(btn_create_competition)
 ### então: 
-deve ser encaminhado para uma página de criação de nova competição.
+a competição é criada e a tela é redirecionada para a tela da Sua Competição(myCompetition)
 ***
 ## 2ª história: 
 Eu, enquanto administrador, devo poder decidir qual das equipes saiu vencedora da partida;
 ## Critérios de aceitação:
 ### dado: 
-que o login foi feito por uma conta cadastrada como administrador
+que o login foi feito por uma conta cadastrada como administrador e está na tela da Sua Competição(myCompetition)
 ### quando: 
-uma partida for finalizada
+uma partida for finalizada e o print for colocado no Ver print(btn_see_print), deve ser clicado no botão do time vencedor, Time 1(btn_winner_1) ou Time 2(btn_winner_2).
 ### então: 
-deve ser possível cadastrar o vencedor.
+o vencedor é cadastrado e avança de fase.
 ***
 ## 3ª história: 
 Eu, enquanto administrador, devo receber denúncias de hackers no jogo e poder pausar a competição para averiguar;
 ## Critérios de aceitação:
 ### dado: 
-que o login foi feito por uma conta cadastrada como administrador
+que o login foi feito por uma conta cadastrada como administrador e está na tela da Sua Competição(myCompetition)
 ### quando: 
-receber denúncias de hackers na partida
+receber denúncias de hackers na partida e clicar no botão de Pausar competição(my_comp_pause) localizado em Ações do administrador
 ### então: 
-permitir que seja pausada para averiguação.
+a competição deve ser pausada para averiguar as denúncias.
 ***
 ## 4ª história: 
 Eu,como administrador, devo poder mandar mensagens para os integrantes das equipes;
 ## Critérios de aceitação:
 ### dado: 
-que o login foi feito por uma conta cadastrada como administrador
+que o login foi feito por uma conta cadastrada como administrador e está na tela da Sua Competição(myCompetition)
 ### quando: 
-selecionar uma partida e clicar no botão de “Enviar Mensagem”
+selecionar uma partida e clicar no botão de Enviar mensagem(my_comp_send_message) localizado em Ações do administrador
 ### então: 
-permitir enviar mensagens que podem ser lidas por todos os integrantes das equipes.
+abre o chat para enviar mensagens que podem ser lidas por todos os integrantes das equipes.
 
 
 
