@@ -219,15 +219,15 @@ Eu, enquanto administrador, quero poder criar um campeonato, para que as equipes
 que o login foi feito por uma conta cadastrada como administrador
 ### quando: 
 estiver na tela de Nova Competição(newCompetition), preencher os campos obrigatórios para cadastrar a nova competição:
-Nome da Competição(competition_name),
-Sigla(competition_initials),
-Nivel(competition_level),
-Data/Horário início(competition_initial_date),
-Data/Horário fim(competition_final_date),
-Data/Horário início da inscrição(competition_initial_subscription_date),
-Data/Horário fim da inscrição(competition_final_subscription_date),
-Premiação(competition_rewards),
-Regras(competition_rules)
+1. Nome da Competição(competition_name),
+2. Sigla(competition_initials),
+3. Nivel(competition_level),
+4. Data/Horário início(competition_initial_date),
+5. Data/Horário fim(competition_final_date),
+6. Data/Horário início da inscrição(competition_initial_subscription_date),
+7. Data/Horário fim da inscrição(competition_final_subscription_date),
+8. Premiação(competition_rewards),
+9. Regras(competition_rules)
 e clicar em Enviar(btn_create_competition)
 ### então: 
 a competição é criada e a tela é redirecionada para a tela da Sua Competição(myCompetition)
