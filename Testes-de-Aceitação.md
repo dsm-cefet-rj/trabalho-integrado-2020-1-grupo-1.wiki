@@ -228,7 +228,7 @@ estiver na tela de Nova Competição(newCompetition), preencher os campos obriga
 7. Data/Horário fim da inscrição(competition_final_subscription_date),
 8. Premiação(competition_rewards),
 9. Regras(competition_rules)
-e clicar em Enviar(btn_create_competition)
+#e clicar em Enviar(btn_create_competition)
 ### então: 
 a competição é criada e a tela é redirecionada para a tela da Sua Competição(myCompetition)
 ***
