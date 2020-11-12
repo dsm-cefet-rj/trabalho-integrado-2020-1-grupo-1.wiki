@@ -7,6 +7,9 @@
 |Elemento|ID|
 |:------:|:-:|
 |Tela|myCompetition|
+|Botão vencedor 1|btn_winner_1|
+|Botão vencedor 2|btn_winner_2|
+|Botão ver print|btn_see_print|
 |Botão de pausar competição|my_comp_pause|
 |Botão de enviar mensagem|my_comp_send_message|
 |Botão de editar data e horário|btn_edit_datehour|
