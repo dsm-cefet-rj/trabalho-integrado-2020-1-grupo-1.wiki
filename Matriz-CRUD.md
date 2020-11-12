@@ -7,7 +7,7 @@
 |Ver usuário|R|||||
 |Deletar Usuário|D|||||
 |Nova equipe||C||||
-|Ver equipe||R||||
+|Ver equipe|R|R||||
 |Deletar equipe||D||||
 |Sair da equipe||||||
 |Nova competição|||C|||
