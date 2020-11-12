@@ -6,6 +6,7 @@
 
 |Elemento|ID|
 |:------:|:-:|
+|Botão menu|btn_menu|
 |Botão minhas opções|btn_my_options|
 |Botão equipe|btn_team|
 |Botão competições|btn_competition|
