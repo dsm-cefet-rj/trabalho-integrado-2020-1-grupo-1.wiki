@@ -11,14 +11,14 @@
 |Deletar equipe||D||||
 |Sair da equipe||||||
 |Nova competição|||C|||
-|Ver competição|||R|||
+|Ver competição||R|R||R|
 |Editar competição|||U|||
 |Excluir competição|||D|||
 |Nova partida||||C||
 |Ver partida||||R||
 |Atualizar partida||||U||
 |Nova série|||||C|
-|Ver série|||||R|
+|Ver série||||R|R|
 |Atualizar série|||||U|
 
 </div>
