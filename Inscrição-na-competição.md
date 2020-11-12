@@ -6,6 +6,7 @@
 
 |Elemento|ID|
 |:------:|:-:|
+|Botão menu|btn_menu|
 |Tela|competitionDetails|
 |Botão de inscrição|btn_subscription|
 
