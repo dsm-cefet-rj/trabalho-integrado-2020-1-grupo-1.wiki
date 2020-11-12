@@ -5,6 +5,7 @@
 |Elemento|ID|
 |:------:|:-:|
 |Tela|team|
+|Botão menu|btn_menu|
 |Botão de aceitar|btn_accept|
 |Botão recusar|btn_reject|
 |Botão criar equipe|btn_create_team|
