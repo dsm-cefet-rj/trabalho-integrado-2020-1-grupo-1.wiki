@@ -6,8 +6,8 @@
 
 |Elemento|ID|Domínio|
 |:------:|:-:|:----:|
-|Tela|editProfile|
-|Botão menu|btn_menu|
+|Tela|editProfile||
+|Botão menu|btn_menu||
 |Input nome|edit_name|String|
 |Input username|edit_username|String contendo um valor ainda não presente em um registro na base de dados ou o valor atual do registro|
 |Botão upload|btn_select_image|Imagem no formato JPG ou PNG|
