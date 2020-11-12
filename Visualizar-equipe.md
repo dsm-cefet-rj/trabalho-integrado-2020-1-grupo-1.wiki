@@ -7,6 +7,7 @@
 |Elemento|ID|
 |:------:|:-:|
 |Tela|viewTeam|
+|Botão menu|btn_menu|
 |Botão adicionar membro|btn_add_member|
 |Botão deletar equipe|btn_delete_team|
 |Botão usuário|btn_**username**_**usuario**|
