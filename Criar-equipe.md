@@ -7,6 +7,7 @@
 |Elemento|ID|Domínio|
 |:------:|:-:|:----:|
 |Tela|newTeam||
+|Botão menu|btn_menu||
 |Input nome da equipe|team_name|String|
 |Input sigla|team_initials|String|
 |Botão upload|btn_select_image|Imagem de formato PNG|
