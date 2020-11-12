@@ -7,6 +7,7 @@
 |Elemento|ID|Domínio|
 |:------:|:-:|:----:|
 |Tela|newCompetition||
+|Botão menu|btn_menu||
 |Input nome da competição|competition_name|String|
 |Input sigla|competition_initials|String|
 |Botão de upload|competition_select_picture|Imagem no formato PNG ou JPG|
