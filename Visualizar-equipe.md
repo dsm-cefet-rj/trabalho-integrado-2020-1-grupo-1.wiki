@@ -12,3 +12,16 @@
 |Botão usuário|btn_**username**_**usuario**|
 
 </div>
+
+<br/>
+
+<div align="center">
+
+![Convidar usuário](https://uploaddeimagens.com.br/images/002/955/519/full/invite.png?1605036690)
+
+|Elemento|ID|
+|:------:|:-:|
+|Input username usuário|input_username|
+|Botão convidar|btn_invite|
+
+</div>
