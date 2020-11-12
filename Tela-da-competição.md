@@ -7,6 +7,7 @@
 |Elemento|ID|
 |:------:|:-:|
 |Tela|viewCompetition|
+|Botão menu|btn_menu|
 |Botão da equipe na competição|competition_team_**numero**|
 
 </div>
