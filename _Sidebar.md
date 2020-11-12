@@ -1,13 +1,13 @@
 <h3 align="center">Índice</h3>
 
-##### Wiki
+#### Wiki
 
 - [Home](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki)
 - [Matriz CRUD](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Matriz-CRUD)
 - [Matriz Perfil x Funcionalidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Matriz-Perfil-x-Funcionalidade)
 - [Testes de Aceitação](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Testes-de-Aceitação)
 
-##### Protótipos
+#### Protótipos
 
 - [Login](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Login)
 - [Cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Cadastro)
