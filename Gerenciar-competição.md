@@ -7,6 +7,7 @@
 |Elemento|ID|
 |:------:|:-:|
 |Tela|myCompetition|
+|Botão menu|btn_menu|
 |Botão vencedor 1|btn_winner_1|
 |Botão vencedor 2|btn_winner_2|
 |Botão ver print|btn_see_print|
