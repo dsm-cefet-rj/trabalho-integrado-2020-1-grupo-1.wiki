@@ -7,6 +7,7 @@
 |Elemento|ID|
 |:------:|:-:|
 |Tela|team|
+|Botão menu|btn_menu|
 |Botão visualizar|btn_viewTeam|
 |Botão sair|btn_leave|
 
