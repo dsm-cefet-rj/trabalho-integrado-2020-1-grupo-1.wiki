@@ -7,6 +7,7 @@
 |Elemento|ID|Domínio|
 |:------:|:-:|:----:|
 |Tela|viewMatch||
+|Botão menu|btn_menu||
 |Botão enviar print|btn_send_print|Imagem no formato PNG ou JPG|
 |Botão reportar|btn_report||
 
