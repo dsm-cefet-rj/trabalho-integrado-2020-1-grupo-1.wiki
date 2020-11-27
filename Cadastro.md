@@ -7,7 +7,7 @@
 |Elemento|ID|Domínio|
 |:------:|:-:|:----:|
 |Tela|signup||
-|Input nome|signup_name||
+|Input nome|signup_name|String de tamanho máximo de 200 caracteres|
 |Input username|signup_username|String contendo um valor ainda não presente em um registro na base de dados com tamanho mínimo de 3 caracteres e tamanho máximo de 16 caracteres|
 |Botão upload|btn_select_image|Imagem com formato JPG ou PNG|
 |Input email|signup_email|String representando um endereço de email com formato e domínio válidos|
