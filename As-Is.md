@@ -4,7 +4,7 @@
 
 Atualmente o estilo arquitetural do projeto é em Camadas, seguindo o padrao MVC. Abaixo podemos ver o diagrama de pacotes que explicita bem a comunicação entre cada um dos componentes.
 
-![Imagem1](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/trab_arquitetura-As-Is.svg)
+![Imagem1 - Diagrama de Pacotes](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/trab_arquitetura-As-Is.svg)
 
 Acesse o diagrama clicando [aqui](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/trab_arquitetura-As-Is.svg)
 
@@ -54,5 +54,14 @@ Para entender melhor a função de cada um desses módulos observe a tabela abai
 </table>
 
 
-### Análise do Principal Caso de Uso
+### Análise do Caso de Uso
 
+O diagrama de comunicação foi elaborado visando representar ordenação estrutural em que as mensagens são trocadas entre os objetos do sistema. Com uma ênfase nos objetos de um caso de uso principal, e suas mensagens.  
+
+Em nosso diagrama de comunicação, tratamos do caso de uso no qual um usuário se inscreve em uma competição do jogo, passamos por todas as etapas desde o cadastro no sistema, explicitando as mensagens ( de 1 a 7) trocadas  entre os objetos do sitema passando pela criação de uma equipe até o momento de inscrição em uma competição.  
+
+Com isso, o nosso objetivo foi demostrado como os componentes em um caso de uso fundamental para a aplicação conversam.  
+
+![Imagem2 - Diagrama de Comunicação](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/Diagrama_de_comunicacao_cadastro_de_equipes.svg)
+
+Acesse o diagrama clicando [aqui](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/Diagrama_de_comunicacao_cadastro_de_equipes.svg)
