@@ -24,3 +24,9 @@
 - [Tela da partida](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Tela-da-partida)
 - [Nova competição](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Nova-competição)
 - [Gerenciar competição](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Gerenciar-competição)
+
+### Arquitetura
+
+- [As-Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/As-Is)
+- [To-Be](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/To-Be)
+- [Code Smells](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Code-Smells)
