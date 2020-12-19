@@ -33,4 +33,4 @@ A arquitetura As-Is estava bem elaborada e seguindo padrões utilizados no merca
 
 ### Outras modificações
 
-Além das mudanças arquiteturais alguns _code smells_ foram encontrados. Para ver as mudanças sugeridas para esses problemas acesse a [página[(https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/To-Be/_edit) referente a eles.
+Além das mudanças arquiteturais alguns _code smells_ foram encontrados. Para ver as mudanças sugeridas para esses problemas acesse a [página](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/To-Be/_edit) referente a eles.
