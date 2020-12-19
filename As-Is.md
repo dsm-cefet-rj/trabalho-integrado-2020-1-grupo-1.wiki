@@ -1,8 +1,12 @@
 # Arquitetura As-Is
 
+### Análise Estrutural do Código
+
 Atualmente o estilo arquitetural do projeto é em Camadas, seguindo o padrao MVC. Abaixo podemos ver o diagrama de pacotes que explicita bem a comunicação entre cada um dos componentes.
 
 ![Imagem1](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/trab_arquitetura-As-Is.svg)
+
+Acesse o diagrama clicando [aqui](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/trab_arquitetura-As-Is.svg)
 
 Para entender melhor a função de cada um desses módulos observe a tabela abaixo:
 
@@ -48,3 +52,7 @@ Para entender melhor a função de cada um desses módulos observe a tabela abai
 <td>Esse módulo tem o objetivo de realizar testes unitários na aplicação para garantir o bom funcionamento das partes e evitar possíveis problemas.</td>
 </tr>
 </table>
+
+
+### Análise do Principal Caso de Uso
+
