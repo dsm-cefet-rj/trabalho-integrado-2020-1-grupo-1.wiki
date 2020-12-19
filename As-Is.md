@@ -8,7 +8,7 @@ Atualmente o estilo arquitetural do projeto é em Camadas, seguindo o padrao MVC
 
 Acesse o diagrama clicando [aqui](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/trab_arquitetura-As-Is.svg)
 
-Para entender melhor a função de cada um desses módulos observe a tabela abaixo:
+Para entender melhor a função de cada um desses módulos observe a tabela de responsabilidades abaixo:
 
 <table>
 <tr>
