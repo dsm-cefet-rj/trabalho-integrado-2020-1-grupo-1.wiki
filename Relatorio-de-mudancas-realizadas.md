@@ -1,6 +1,6 @@
 # Relatório de Mudanças Realizadas
 
-Esse relatório visa apresentar quais mudanças foram realizadas na arquitetura entre as sprints 1 e 2. Os códigos apresentados são referentes aos utilizados na página de arquitetura To-Be, onde são indicadas as sugestões de alteração.
+Esse relatório visa apresentar quais mudanças foram realizadas na arquitetura entre as sprints 1 e 2. Os códigos apresentados são referentes aos utilizados na página de arquitetura To-Be, onde são indicadas as sugestões de alteração e aos utilizados na página code smells, onde são apresentados alguns padrões ruins de projetos.
 
 <table>
 <tr>
@@ -45,6 +45,22 @@ Esse relatório visa apresentar quais mudanças foram realizadas na arquitetura 
 </tr>
 <tr>
 	<td>SM10</td>
+	<td>???</td>
+</tr>
+<tr>
+	<td>CS01</td>
+	<td>???</td>
+</tr>
+<tr>
+	<td>CS02</td>
+	<td>???</td>
+</tr>
+<tr>
+	<td>CS03</td>
+	<td>???</td>
+</tr>
+<tr>
+	<td>CS04</td>
 	<td>???</td>
 </tr>
 </table>
