@@ -6,7 +6,7 @@ A arquitetura To-Be é uma proposta para melhorar a arquitetura As-Is. Veja abai
 
 Acesse o diagrama clicando [aqui](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/trab_arquitetura-To-be.svg)
 
-A arquitetura As-Is estava bem elaborada e seguindo padrões utilizados no mercado, portanto não houveram muitas modificações. A tabela a seguir apresenta as modificações sugeridas e suas justificativas.
+A tabela a seguir apresenta as modificações sugeridas e suas justificativas.
 
 <table>
 <tr>
