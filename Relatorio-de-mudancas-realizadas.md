@@ -1,0 +1,43 @@
+# Relatório de Mudanças Realizadas
+
+Esse relatório visa apresentar quais mudanças foram realizadas na arquitetura entre as sprints 1 e 2. Os códigos apresentados são referentes aos utilizados na página de arquitetura To-Be, onde são indicadas as sugestões de alteração.
+
+<table>
+<tr>
+	<th>Código</th>
+	<th>Status</th>
+</tr>
+<tr>
+	<td>SM01</td>
+	<td></td>
+</tr>
+<tr>
+	<td>SM02</td>
+	<td></td>
+</tr>
+<tr>
+	<td>SM03</td>
+	<td></td>
+</tr>
+<tr>
+	<td>SM04</td>
+	<td></td>
+</tr>
+<tr>
+	<td>SM05</td>
+	<td></td>
+</tr>
+<tr>
+	<td>SM06</td>
+	<td></td>
+</tr>
+<tr>
+	<td>SM07</td>
+	<td></td>
+</tr>
+<tr>
+	<td>SM08</td>
+	<td></td>
+</tr>
+</table>
+
