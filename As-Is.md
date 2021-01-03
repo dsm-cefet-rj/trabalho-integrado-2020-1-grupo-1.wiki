@@ -66,9 +66,9 @@ Acesse o diagrama clicando [aqui](https://github.com/dsm-cefet-rj/trabalho-integ
 ### Padrões de Projeto Encontrados
 
 Durante a análise de arquitetura as-is alguns padrões de projeto foram encontrados são eles:
-- Builder;
+- Builder:
     O padrão Builder foi encontrado no front-end. Como uma boa prática do framework utilizado, componentes de tela são separados para que possam ser reaproveitados em outras. No projeto isso foi implementado guardando os componentes nesse [diretório](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/tree/main/frontend/src/components).
-- Publish-subscribe;
+- Publish-subscribe:
     O padrão publish-subscribe foi utilizado no projeto para realizar a inscrição em uma equipe. Após criado uma equipe outros usuários podem solicitar participar da mesma.
-- Proxy.
+- Proxy:
     O padrão proxy foi utilizado no projeto para validar requisições a API criada através de middlewares de validação.
