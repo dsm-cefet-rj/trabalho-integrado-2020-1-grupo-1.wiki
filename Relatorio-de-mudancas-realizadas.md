@@ -25,27 +25,27 @@ Esse relatório visa apresentar quais mudanças foram realizadas na arquitetura 
 </tr>
 <tr>
 	<td>SM05</td>
-	<td>???</td>
+	<td>Realizado</td>
 </tr>
 <tr>
 	<td>SM06</td>
-	<td>???</td>
+	<td>Não realizado</td>
 </tr>
 <tr>
 	<td>SM07</td>
-	<td>???</td>
+	<td>Não realizado</td>
 </tr>
 <tr>
 	<td>SM08</td>
-	<td>???</td>
+	<td>Não realizado</td>
 </tr>
 <tr>
 	<td>SM09</td>
-	<td>???</td>
+	<td>Realizado</td>
 </tr>
 <tr>
 	<td>SM10</td>
-	<td>???</td>
+	<td>Não realizado</td>
 </tr>
 <tr>
 	<td>CS01</td>
