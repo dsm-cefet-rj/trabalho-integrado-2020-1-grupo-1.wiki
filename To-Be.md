@@ -54,6 +54,16 @@ A tabela a seguir apresenta as modificações sugeridas e suas justificativas.
 	<td>Criar um pacote para centralizar os arquivos do Yup</td>
 	<td>Varios usos do yup estão separados em diversos pacotes, validators, rules. Isto é camada de vista, controle ou modelo? Não poderiam ser agrupados estes usos?</td>
 </tr>
+<tr>
+	<td>SM09</td>
+	<td>Utilizar o Redux para controlar o estado geral da aplicação</td>
+	<td>O estado geral do front-end não é controlado, uma série de benefícios foram perdidos por não utilizarem o Redux.</td>
+</tr>
+<tr>
+	<td>SM10</td>
+	<td>Identificar de forma clara onde cada pacote se encontra dentro do um MVC (arquitetura utilizada)</td>
+	<td>Muitos pacodes no back-end e no front-end para mim não ficaram claros de que camadas pertenceriam em um MVC.</td>
+</tr>
 </table>
 
 ### Outras modificações
