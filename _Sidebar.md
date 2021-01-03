@@ -29,4 +29,6 @@
 
 - [As-Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/As-Is)
 - [To-Be](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/To-Be)
+- [Relatório de Mudanças Realizadas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Relatorio-de-mudancas-realizadas)
+- [Táticas para Requisitos não Funcionais](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Requisitos-nao-funcionais)
 - [Code Smells](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Code-Smells)
