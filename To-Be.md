@@ -29,6 +29,22 @@ A arquitetura As-Is estava bem elaborada e seguindo padrões utilizados no merca
 <td>Remoção do arquivo <a href="https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/tree/main/backend/src/services">index.js</a> que centraliza os serviços.</td>
 <td>Esse tipo de centralização não é necessária, podemos importar cada serviço diretamente onde forem utilizados. Essa centralização juntou serviços com funções completamentes distintas, como por exemplo formatar uma data e verificar existência de rotas. Além disso, dificulta a manutenção quando adicionado um novo serviço, para seguir o padrão o arquivo index também deveria ser atualizado.</td>
 </tr>
+<tr>
+	<td>Alterar nomes dos pacotes para nomes que definam suas responsabilidades</td>
+	<td>Nomes dos pacotes não refletem claramente as suas responsabilidades (front-end components significa o que quando você lê?)</td>
+</tr>
+<tr>
+	<td>Separar responsabilidades nas páginas do front-end</td>
+	<td>No front-end os componentes no pacote Pages estão com muitas responsabilidades. Eles fazem o controle da vista e a exibição da mesma. Separar as responsabilidades.</td>
+</tr>
+<tr>
+	<td>Redefinir as camadas do back-end</td>
+	<td>No back-end os controladores me parecem camada de controle, mas eles recebem elementos da camada de vista como req e resp, e fazem uso deles. As camadas não estão bem definidas no back-end.</td>
+</tr>
+<tr>
+	<td>Criar um pacote para centralizar os arquivos do Yup</td>
+	<td>Varios usos do yup estão separados em diversos pacotes, validators, rules. Isto é camada de vista, controle ou modelo? Não poderiam ser agrupados estes usos?</td>
+</tr>
 </table>
 
 ### Outras modificações
