@@ -39,5 +39,13 @@ Esse relatório visa apresentar quais mudanças foram realizadas na arquitetura 
 	<td>SM08</td>
 	<td>???</td>
 </tr>
+<tr>
+	<td>SM09</td>
+	<td>???</td>
+</tr>
+<tr>
+	<td>SM10</td>
+	<td>???</td>
+</tr>
 </table>
 
