@@ -47,10 +47,6 @@ Para entender melhor a função de cada um desses módulos observe a tabela de r
 <td>Database</td>
 <td>O banco de dados é responsável por armazenar as informações referentes à aplicação, usuários, competições, etc</td>
 </tr>
-<tr>
-<td>Testes Unitários</td>
-<td>Esse módulo tem o objetivo de realizar testes unitários na aplicação para garantir o bom funcionamento das partes e evitar possíveis problemas.</td>
-</tr>
 </table>
 
 
