@@ -1,6 +1,6 @@
 # Relatório de Mudanças Realizadas
 
-Esse relatório visa apresentar quais mudanças foram realizadas na arquitetura entre as sprints 1 e 2. Os códigos apresentados são referentes aos utilizados na página de arquitetura To-Be, onde são indicadas as sugestões de alteração e aos utilizados na página code smells, onde são apresentados alguns padrões ruins de projetos.
+Esse relatório visa apresentar quais mudanças foram realizadas na arquitetura entre as sprints 1 e 2. Os códigos apresentados são referentes aos utilizados na página [To-Be](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/To-Be), onde são indicadas as sugestões de alteração e aos utilizados na página [Code Smells](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/wiki/Code-Smells), onde são apresentados alguns padrões ruins de projetos.
 
 <table>
 <tr>
