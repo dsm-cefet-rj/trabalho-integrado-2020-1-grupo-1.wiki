@@ -49,19 +49,15 @@ Esse relatório visa apresentar quais mudanças foram realizadas na arquitetura 
 </tr>
 <tr>
 	<td>CS01</td>
-	<td>???</td>
+	<td>Não realizado</td>
 </tr>
 <tr>
 	<td>CS02</td>
-	<td>???</td>
+	<td>Não realizado</td>
 </tr>
 <tr>
 	<td>CS03</td>
-	<td>???</td>
-</tr>
-<tr>
-	<td>CS04</td>
-	<td>???</td>
+	<td>Não realizado</td>
 </tr>
 </table>
 
