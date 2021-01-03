@@ -61,3 +61,14 @@ Com isso, o nosso objetivo foi demostrado como os componentes em um caso de uso 
 ![Imagem2 - Diagrama de Comunicação](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/Diagrama_de_comunicacao_cadastro_de_equipes.svg)
 
 Acesse o diagrama clicando [aqui](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/blob/main/wiki-images/Diagrama_de_comunicacao_cadastro_de_equipes.svg)
+
+
+### Padrões de Projeto Encontrados
+
+Durante a análise de arquitetura as-is alguns padrões de projeto foram encontrados são eles:
+- Builder;
+    O padrão Builder foi encontrado no front-end. Como uma boa prática do framework utilizado, componentes de tela são separados para que possam ser reaproveitados em outras. No projeto isso foi implementado guardando os componentes nesse [diretório](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/tree/main/frontend/src/components).
+- Publish-subscribe;
+    O padrão publish-subscribe foi utilizado no projeto para realizar a inscrição em uma equipe. Após criado uma equipe outros usuários podem solicitar participar da mesma.
+- Proxy.
+    O padrão proxy foi utilizado no projeto para validar requisições a API criada através de middlewares de validação.
