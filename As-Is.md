@@ -68,7 +68,13 @@ Acesse o diagrama clicando [aqui](https://github.com/dsm-cefet-rj/trabalho-integ
 Durante a análise de arquitetura as-is alguns padrões de projeto foram encontrados são eles:
 - __Builder:__
     O padrão Builder foi encontrado no front-end. Como uma boa prática do framework utilizado, componentes de tela são separados para que possam ser reaproveitados em outras. No projeto isso foi implementado guardando os componentes nesse [diretório](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-1/tree/main/frontend/src/components).
-- __Publish-subscribe:__
-    O padrão publish-subscribe foi utilizado no projeto para realizar a inscrição em uma equipe. Após criado uma equipe outros usuários podem solicitar participar da mesma.
 - __Proxy:__
     O padrão proxy foi utilizado no projeto para validar requisições a API criada através de middlewares de validação.
+
+### Estilos Arquiteturais Encontrados
+
+Durante a análise de arquitetura as-is alguns estilos arquiteturais foram encontrados são eles:
+- __Publish-subscribe:__
+    O estilo arquitetural publish-subscribe foi utilizado no projeto para realizar a inscrição em uma equipe. Após criado uma equipe outros usuários podem solicitar participar da mesma.
+- __Cliente-Servidor:__
+    O estilo arquitetural cliente-servidor foi utilizado para conectar o front-end com o back-end, fazendo requisições para a API criada.
