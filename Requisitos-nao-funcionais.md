@@ -42,7 +42,11 @@ As táticas a seguir levam em conta a política de segurança do tópico anterio
     - Os números não devem ser sequenciais
     - Os letras não devem ser sequenciais
     - Os números não devem representar a data de nascimento
-- Autenticação dos atores: todo ator do sistema deve ser autenticado com código por email ou telefone.
+- Autenticação dos atores: todo ator do sistema deve ser autenticado com código por email ou telefone. Isso porque não existe nenhum outro nível de garantia que comprove que o ator que está acessando a conta é aquele que realmente deveria realizar o acesso.
+- Garantir segredo da informação: Uma das sensibilidades do sistema na área do usuário e partidas é a não atualização de token durante toda a execução do sistema, permitindo acesso sem uso de senha caso este token seja descoberto. Assim a tática proposta é:
+  - Modificação do token de acesso de 5 em 5 minutos.
+  - Contas sem atividade dentro de 5 minutos devem ser desconectadas e o token deve ser desligado.
+  - Contas desconectadas devem se desconectar ao token de acesso. Assim, novos logins geram novos tokens.
 
 ## 2 - Definição das táticas de confiabilidade
 
