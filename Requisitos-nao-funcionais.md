@@ -31,16 +31,18 @@ Admininstrador | Acesso completo | Acesso completo | Acesso completo
 
 ### Definição das táticas
 As táticas a seguir levam em conta a política de segurança do tópico anterior e as principais sensibilidades do sistema detectadas na avaliação dos requisitos não funcionais.
-- Considerando o número 4 da tabela de Identificação de recursos sensíveis, o princípio de **defesa em profundidade** deve ser aplicado. Isto é, além da validação de primeiro nível que verifica se o usuário adicionou o login e senha corretos, devem ser feitas as seguintes verificações:
-  - "Não sou um robô", para evitar que algum programa tente realizar o login por força bruta,
-  - Verificação de login único. Neste caso, deve-se garantir por exemplo que o login do user123 está sendo confirmado apenas se nenhum user123 estiver online no sistema.
-- Considerando o número 1 da tabela de Identificação de recursos sensíveis, o princípio de **separação e compartimentação** deveria ser aplicado. Neste caso, a tática proposta é separar as funcionalidades dos administradores do sistema em um serviço separado. Como o privilégio destes atores é alto (possibilidade de alterar dados de partida e manipulações com usuários), o link de acesso deveria ser privado a este tipo de usuário e o serviço deveria ser separado.
-- Considerando os números 2, 3 e 4 da tabela de Identificação de recursos sensíveis, o princípio de **uso de padrões seguros** deveria ser aplicado.
-  - A senha deve possuir caracteres numéricos e não numéricos
-  - A senha deve ter no mínimo 8 caracteres
-  - Os números não devem ser sequenciais
-  - Os letras não devem ser sequenciais
-  - Os números não devem representar a data de nascimento
+- Aplicar princípios de segurança reconhecidos
+  - Considerando o número 4 da tabela de Identificação de recursos sensíveis, o princípio de **defesa em profundidade** deve ser aplicado. Isto é, além da validação de primeiro nível que verifica se o usuário adicionou o login e senha corretos, devem ser feitas as seguintes verificações:
+    - "Não sou um robô", para evitar que algum programa tente realizar o login por força bruta,
+    - Verificação de login único. Neste caso, deve-se garantir por exemplo que o login do user123 está sendo confirmado apenas se nenhum user123 estiver online no sistema.
+  - Considerando o número 1 da tabela de Identificação de recursos sensíveis, o princípio de **separação e compartimentação** deveria ser aplicado. Neste caso, a tática proposta é separar as funcionalidades dos administradores do sistema em um serviço separado. Como o privilégio destes atores é alto (possibilidade de alterar dados de partida e manipulações com usuários), o link de acesso deveria ser privado a este tipo de usuário e o serviço deveria ser separado.
+  - Considerando os números 2, 3 e 4 da tabela de Identificação de recursos sensíveis, o princípio de **uso de padrões seguros** deveria ser aplicado.
+    - A senha deve possuir caracteres numéricos e não numéricos
+    - A senha deve ter no mínimo 8 caracteres
+    - Os números não devem ser sequenciais
+    - Os letras não devem ser sequenciais
+    - Os números não devem representar a data de nascimento
+- Autenticação dos atores: todo ator do sistema deve ser autenticado com código por email ou telefone.
 
 ## 2 - Definição das táticas de confiabilidade
 
